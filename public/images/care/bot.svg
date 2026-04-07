@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#E8D9FF"/>
+      <stop offset="1" stop-color="#D6EEFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="520" height="360" rx="28" fill="url(#bg)"/>
+
+  <!-- floating flowers -->
+  <g opacity="0.25">
+    <circle cx="80" cy="80" r="16" fill="#FFF6BF"/>
+    <circle cx="105" cy="95" r="10" fill="#E8D9FF"/>
+    <circle cx="430" cy="70" r="16" fill="#FFF6BF"/>
+    <circle cx="455" cy="86" r="10" fill="#E8D9FF"/>
+    <circle cx="90" cy="285" r="14" fill="#FFF6BF"/>
+    <circle cx="115" cy="300" r="9" fill="#E8D9FF"/>
+    <circle cx="440" cy="285" r="14" fill="#FFF6BF"/>
+    <circle cx="465" cy="300" r="9" fill="#E8D9FF"/>
+  </g>
+
+  <!-- bot -->
+  <g transform="translate(150 70)">
+    <!-- antenna -->
+    <circle cx="110" cy="15" r="10" fill="#FFD966"/>
+    <path d="M110 25 L110 45" stroke="#5A4FCF" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- head -->
+    <rect x="40" y="45" width="140" height="120" rx="28" fill="#FFF6BF" stroke="#5A4FCF" stroke-width="6"/>
+    <rect x="62" y="70" width="96" height="60" rx="18" fill="#D6EEFF" opacity="0.95"/>
+
+    <!-- eyes -->
+    <circle cx="92" cy="100" r="10" fill="#3b2aa3"/>
+    <circle cx="128" cy="100" r="10" fill="#3b2aa3"/>
+
+    <!-- mouth -->
+    <path d="M90 124 C104 136 116 136 130 124" fill="none" stroke="#5A4FCF" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- body -->
+    <rect x="55" y="170" width="110" height="110" rx="26" fill="#E8D9FF" stroke="#5A4FCF" stroke-width="6"/>
+
+    <!-- leaf icon -->
+    <path d="M110 205 C85 205 78 235 98 248 C120 262 150 244 145 220 C142 205 130 195 110 205Z"
+          fill="#2E9E7A" opacity="0.95"/>
+    <path d="M104 220 C116 224 126 234 132 246" fill="none" stroke="#155e75" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- feet -->
+    <rect x="62" y="285" width="36" height="18" rx="9" fill="#155e75"/>
+    <rect x="122" y="285" width="36" height="18" rx="9" fill="#155e75"/>
+  </g>
+
+  <!-- badge -->
+  <rect x="110" y="300" width="300" height="38" rx="16" fill="#E8D9FF" opacity="0.95"/>
+  <text x="260" y="325" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="16" fill="#3b2aa3">
+    Care Assistant • Simple tips • Rule-based
+  </text>
+</svg>

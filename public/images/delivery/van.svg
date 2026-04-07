@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#D6EEFF"/>
+      <stop offset="1" stop-color="#E8D9FF"/>
+    </linearGradient>
+    <linearGradient id="van" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFF6BF"/>
+      <stop offset="1" stop-color="#E8D9FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="520" height="360" rx="28" fill="url(#bg)"/>
+
+  <!-- road -->
+  <rect x="50" y="270" width="420" height="38" rx="16" fill="#FFF6BF" opacity="0.95"/>
+  <rect x="80" y="287" width="90" height="8" rx="4" fill="#D6EEFF" opacity="0.7"/>
+  <rect x="210" y="287" width="90" height="8" rx="4" fill="#D6EEFF" opacity="0.7"/>
+  <rect x="340" y="287" width="90" height="8" rx="4" fill="#D6EEFF" opacity="0.7"/>
+
+  <!-- clouds -->
+  <g opacity="0.35" fill="#FFF6BF">
+    <ellipse cx="120" cy="80" rx="40" ry="18"/>
+    <ellipse cx="160" cy="80" rx="30" ry="14"/>
+    <ellipse cx="390" cy="70" rx="40" ry="18"/>
+    <ellipse cx="430" cy="70" rx="30" ry="14"/>
+  </g>
+
+  <!-- delivery van -->
+  <g transform="translate(95 135)">
+    <!-- body -->
+    <rect x="40" y="55" width="290" height="105" rx="24" fill="url(#van)" stroke="#5A4FCF" stroke-width="6"/>
+    <rect x="240" y="30" width="90" height="130" rx="22" fill="#D6EEFF" stroke="#5A4FCF" stroke-width="6"/>
+
+    <!-- window -->
+    <rect x="255" y="45" width="60" height="45" rx="12" fill="#FFF6BF" opacity="0.95"/>
+    <!-- door line -->
+    <path d="M250 35 V160" stroke="#5A4FCF" stroke-width="4" opacity="0.6"/>
+
+    <!-- logo badge -->
+    <rect x="78" y="80" width="120" height="55" rx="16" fill="#E8D9FF" opacity="0.95"/>
+    <text x="138" y="113" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="18" fill="#3b2aa3">
+      FlowerWay
+    </text>
+
+    <!-- bouquet in back -->
+    <g transform="translate(65 20)">
+      <path d="M45 98 L60 125" stroke="#2E9E7A" stroke-width="10" stroke-linecap="round"/>
+      <path d="M75 96 L60 125" stroke="#2E9E7A" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="35" cy="88" r="20" fill="#E8D9FF"/>
+      <circle cx="60" cy="78" r="20" fill="#FFF6BF"/>
+      <circle cx="85" cy="90" r="20" fill="#E8D9FF"/>
+      <circle cx="60" cy="92" r="11" fill="#FFD966"/>
+    </g>
+
+    <!-- wheels -->
+    <circle cx="110" cy="165" r="22" fill="#155e75"/>
+    <circle cx="110" cy="165" r="10" fill="#D6EEFF"/>
+    <circle cx="270" cy="165" r="22" fill="#155e75"/>
+    <circle cx="270" cy="165" r="10" fill="#D6EEFF"/>
+  </g>
+
+  <!-- label -->
+  <rect x="120" y="305" width="280" height="38" rx="16" fill="#E8D9FF" opacity="0.95"/>
+  <text x="260" y="330" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="16" fill="#3b2aa3">
+    Local delivery • ZIP whitelist • 50 km radius
+  </text>
+</svg>
